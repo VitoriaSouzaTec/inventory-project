@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.inventory.service.ProductionSimulationServiceTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 23.94 s -- in com.inventory.service.ProductionSimulationServiceTest

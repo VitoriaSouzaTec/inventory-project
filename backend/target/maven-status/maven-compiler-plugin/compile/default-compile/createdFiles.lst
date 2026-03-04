@@ -1,0 +1,17 @@
+com/inventory/dto/ProductionItemDTO.class
+com/inventory/resource/RawMaterialResource.class
+com/inventory/domain/entity/Product.class
+com/inventory/domain/repository/RawMaterialRepository.class
+com/inventory/dto/ProductRawMaterialDTO.class
+com/inventory/resource/ProductResource.class
+com/inventory/service/RawMaterialService.class
+com/inventory/domain/entity/RawMaterial.class
+com/inventory/resource/ProductionSimulationResource.class
+com/inventory/service/ProductionSimulationService.class
+com/inventory/service/ProductService.class
+com/inventory/dto/ProductionResultDTO.class
+com/inventory/domain/repository/ProductRepository.class
+com/inventory/dto/ProductDTO.class
+com/inventory/dto/RawMaterialDTO.class
+META-INF/panache-archive.marker
+com/inventory/domain/entity/ProductRawMaterial.class

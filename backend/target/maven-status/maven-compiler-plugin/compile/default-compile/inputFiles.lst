@@ -1,0 +1,16 @@
+/app/src/main/java/com/inventory/domain/entity/Product.java
+/app/src/main/java/com/inventory/domain/entity/ProductRawMaterial.java
+/app/src/main/java/com/inventory/domain/entity/RawMaterial.java
+/app/src/main/java/com/inventory/domain/repository/ProductRepository.java
+/app/src/main/java/com/inventory/domain/repository/RawMaterialRepository.java
+/app/src/main/java/com/inventory/dto/ProductDTO.java
+/app/src/main/java/com/inventory/dto/ProductRawMaterialDTO.java
+/app/src/main/java/com/inventory/dto/ProductionItemDTO.java
+/app/src/main/java/com/inventory/dto/ProductionResultDTO.java
+/app/src/main/java/com/inventory/dto/RawMaterialDTO.java
+/app/src/main/java/com/inventory/resource/ProductResource.java
+/app/src/main/java/com/inventory/resource/ProductionSimulationResource.java
+/app/src/main/java/com/inventory/resource/RawMaterialResource.java
+/app/src/main/java/com/inventory/service/ProductService.java
+/app/src/main/java/com/inventory/service/ProductionSimulationService.java
+/app/src/main/java/com/inventory/service/RawMaterialService.java
